@@ -7,224 +7,365 @@
 <meta name="description" content="Descubra um santo para inspirar sua caminhada de fé em 2027. Uma iniciativa da Paróquia São Sebastião – Diocese de Petrópolis.">
 <title>Seu Santo para 2027 | Paróquia São Sebastião</title>
 <style>
-:root{--navy:#17243a;--navy2:#243754;--gold:#b28a45;--gold2:#d9bd82;--cream:#fbf7ef;--paper:#fffdf8;--ink:#282b31;--muted:#77736b;--line:#e8ddc9;--shadow:0 18px 50px rgba(24,32,45,.13)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#fff 0,#f6f0e5 55%,#eee5d5 100%);color:var(--ink);font-family:Georgia,"Times New Roman",serif;min-height:100vh}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;background-image:radial-gradient(#b28a45 .7px,transparent .7px);background-size:17px 17px}
-.wrap{width:min(100% - 30px,760px);margin:auto;position:relative}
+:root{
+  --navy:#152238;--navy2:#24395c;--gold:#b48a42;--gold2:#dfc388;
+  --cream:#faf5eb;--paper:#fffdf9;--ink:#25282e;--muted:#6f685c;
+  --line:#e7dac3;--shadow:0 22px 60px rgba(21,34,56,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;color:var(--ink);font-family:Georgia,"Times New Roman",serif;min-height:100vh;
+  background:radial-gradient(circle at 50% -10%,#ffffff 0%,rgba(250,245,235,.92) 48%,#ece1cd 100%);
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;
+  background-image:radial-gradient(var(--gold) .65px,transparent .65px);
+  background-size:20px 20px;
+}
+.wrap{width:min(100% - 28px,760px);margin:auto;position:relative}
+
 header{text-align:center;padding:34px 0 18px}
-.eyebrow{font:700 10px/1.5 Arial,sans-serif;letter-spacing:.24em;color:var(--gold);text-transform:uppercase}
-.brand{display:flex;justify-content:center;align-items:center;gap:10px;margin-bottom:14px;color:var(--navy);font:700 11px Arial,sans-serif;letter-spacing:.11em;text-transform:uppercase}
-.brand-mark{width:33px;height:33px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:17px}
-h1{font-size:clamp(34px,8vw,58px);line-height:1.02;margin:8px 0 10px;color:var(--navy);font-weight:normal;letter-spacing:-.04em}
-.subtitle{font-size:17px;color:#71644f;margin:0 auto;max-width:470px;line-height:1.5}
-.rule{display:flex;align-items:center;gap:12px;max-width:290px;margin:22px auto 0;color:var(--gold)}.rule:before,.rule:after{content:"";height:1px;background:var(--gold2);flex:1}
-main{padding:12px 0 48px}
-.intro{background:rgba(255,253,248,.72);border:1px solid var(--line);border-radius:20px;padding:22px;text-align:center;box-shadow:0 8px 25px rgba(30,35,45,.04)}
-.intro p{margin:0 auto 17px;max-width:480px;color:#5e5a52;line-height:1.6;font-size:15px}
-.primary{border:0;border-radius:999px;background:linear-gradient(135deg,#b28a45,#d2b474);color:#fff;font:700 13px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:16px 27px;cursor:pointer;box-shadow:0 8px 20px #b28a4540;transition:.2s}
-.primary:hover{transform:translateY(-2px);box-shadow:0 12px 25px #b28a4555}.primary:focus-visible,.secondary:focus-visible{outline:3px solid #263d60;outline-offset:3px}
-.hint{font:11px Arial,sans-serif;color:#8b8478;margin:13px 0 0}
-.result{display:none;margin:25px auto 0;animation:rise .5s ease both}.result.show{display:block}
-@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-.card{position:relative;overflow:hidden;background:var(--paper);border:1px solid var(--gold2);border-radius:23px;padding:17px;box-shadow:var(--shadow)}
-.card:before{content:"";position:absolute;inset:7px;border:1px solid #eadfc9;border-radius:17px;pointer-events:none}
-.card-head{position:relative;text-align:center;background:var(--navy);color:#f5e9cf;border-radius:14px;padding:12px 10px 11px;font:700 10px Arial,sans-serif;letter-spacing:.2em}
-.card-head span{display:block;font:normal 9px Arial,sans-serif;letter-spacing:.12em;color:#d8c18f;margin-top:5px}
-.hero{position:relative;display:grid;grid-template-columns: minmax(118px, .85fr) 1.4fr;gap:18px;align-items:center;padding:23px 13px 18px}
-.art{width:100%;max-width:190px;justify-self:center;filter:drop-shadow(0 9px 12px #1b29431b)}
-.name-wrap .overline{font:700 9px Arial,sans-serif;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}
-.name-wrap h2{font-size:clamp(24px,5.5vw,37px);line-height:1.07;color:var(--navy);font-weight:normal;margin:7px 0 8px}
-.name-wrap .tag{font:italic 13px Georgia,serif;color:#89744e;line-height:1.4}
-.section{position:relative;border-top:1px solid var(--line);padding:15px 10px 13px}
-.section h3{margin:0 0 7px;color:var(--navy);font:700 10px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
-.section p{margin:0;color:#4e4a43;font-size:15px;line-height:1.55}
-.verse{position:relative;background:#f1eadc;border:1px solid #e7d8bb;border-radius:14px;margin:12px 5px 4px;padding:16px;text-align:center}
-.verse .label{font:700 9px Arial,sans-serif;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}
-.verse strong{display:block;color:var(--navy);font-size:23px;font-weight:normal;margin:7px 0 4px}
-.verse p{font-size:14px;line-height:1.45;color:#514b40;margin:0}
-.footnote{text-align:center;padding:17px 8px 8px;color:#71664f;font-size:13px;line-height:1.5;font-style:italic}
-.signature{text-align:center;font:700 9px Arial,sans-serif;letter-spacing:.11em;color:var(--gold);text-transform:uppercase;padding:6px 0 2px}
-.actions{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin:16px 0}
-.secondary{border:1px solid #c8b17e;background:#fffdf8;color:var(--navy);border-radius:999px;padding:12px 16px;font:700 11px Arial,sans-serif;letter-spacing:.05em;cursor:pointer}
+.brand{
+  display:inline-flex;align-items:center;gap:10px;padding:6px 14px;
+  border:1px solid var(--line);border-radius:999px;background:rgba(255,253,249,.85);
+  color:var(--navy);font:700 10.5px/1 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;
+}
+.brand-mark{
+  width:24px;height:24px;border:1px solid var(--gold);border-radius:50%;
+  display:grid;place-items:center;color:var(--gold);font-size:13px;
+}
+.eyebrow{margin-top:16px;font:700 10px/1.5 Arial,sans-serif;letter-spacing:.26em;color:var(--gold);text-transform:uppercase}
+h1{font-size:clamp(36px,8vw,60px);line-height:1.01;margin:8px 0 12px;color:var(--navy);font-weight:normal;letter-spacing:-.03em}
+.subtitle{font-size:17px;color:#685c49;margin:0 auto;max-width:500px;line-height:1.55}
+.rule{display:flex;align-items:center;gap:12px;max-width:280px;margin:20px auto 0;color:var(--gold)}
+.rule::before,.rule::after{content:"";height:1px;background:var(--gold2);flex:1}
+
+main{padding:10px 0 46px}
+.intro{
+  background:rgba(255,253,249,.88);backdrop-filter:blur(6px);
+  border:1px solid var(--line);border-radius:24px;padding:26px 22px;text-align:center;
+  box-shadow:0 12px 32px rgba(21,34,56,.06);
+}
+.intro p{margin:0 auto 20px;max-width:510px;color:#575249;line-height:1.65;font-size:15.5px}
+.primary{
+  border:0;border-radius:999px;
+  background:linear-gradient(135deg,#9f7632,#cfa963 55%,#b48a42);
+  color:#fff;font:700 13px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;
+  padding:16px 30px;cursor:pointer;box-shadow:0 10px 24px rgba(180,138,66,.32);
+  transition:.2s transform,.2s box-shadow;
+}
+.primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(180,138,66,.42)}
+.primary:focus-visible,.secondary:focus-visible,.ghost:focus-visible{outline:3px solid var(--navy2);outline-offset:3px}
+.hint{font:11.5px Arial,sans-serif;color:#82796b;margin:14px 0 0}
+
+.result{display:none;margin:24px auto 0;animation:rise .45s ease both}
+.result.show{display:block}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+.card{
+  position:relative;overflow:hidden;background:var(--paper);
+  border:1px solid var(--gold2);border-radius:26px;padding:20px;box-shadow:var(--shadow);
+}
+.card::before{
+  content:"";position:absolute;inset:8px;border:1px solid #e6d7b9;border-radius:19px;pointer-events:none;
+}
+.card-head{
+  position:relative;text-align:center;
+  background:linear-gradient(135deg,var(--navy),var(--navy2));
+  color:#f7ebd2;border-radius:16px;padding:14px 12px;
+  font:700 10.5px Arial,sans-serif;letter-spacing:.22em;
+}
+.card-head span{display:block;font:400 9.5px Arial,sans-serif;letter-spacing:.14em;color:#dfc692;margin-top:5px}
+
+.name-hero{
+  position:relative;text-align:center;padding:30px 16px 22px;
+}
+.meta-pill{
+  display:inline-block;font:700 9.5px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--gold);background:#fbf4e4;border:1px solid #e7d5b0;border-radius:999px;padding:5px 12px;
+}
+.name-hero h2{
+  font-size:clamp(28px,6vw,44px);line-height:1.1;color:var(--navy);
+  font-weight:normal;margin:14px 0 10px;letter-spacing:-.02em;
+}
+.name-hero .tag{font:italic 15px Georgia,serif;color:#7d6945;line-height:1.45}
+
+.section{position:relative;border-top:1px solid var(--line);padding:18px 14px;text-align:center}
+.section h3{margin:0 0 8px;color:var(--navy);font:700 10px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.section p{margin:0 auto;max-width:580px;color:#4a463f;font-size:16px;line-height:1.65}
+
+.verse{
+  position:relative;background:linear-gradient(180deg,#f5efe2,#efe5d1);
+  border:1px solid #e2d1b0;border-radius:16px;margin:14px 6px 6px;padding:20px 18px;text-align:center;
+}
+.verse .label{font:700 9.5px Arial,sans-serif;letter-spacing:.22em;color:var(--gold);text-transform:uppercase}
+.verse strong{display:block;color:var(--navy);font-size:25px;font-weight:normal;margin:7px 0 6px}
+.verse p{font-size:15px;line-height:1.55;color:#4d473c;margin:0;font-style:italic}
+
+.footnote{text-align:center;padding:18px 10px 6px;color:#6c604a;font-size:13.5px;line-height:1.55;font-style:italic}
+.signature{text-align:center;font:700 9.5px Arial,sans-serif;letter-spacing:.14em;color:var(--gold);text-transform:uppercase;padding:8px 0 4px}
+
+.actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:18px 0 8px}
+.secondary,.ghost{
+  border-radius:999px;padding:12px 18px;font:700 11.5px Arial,sans-serif;letter-spacing:.05em;cursor:pointer;
+}
+.secondary{border:1px solid #c5ad79;background:var(--paper);color:var(--navy)}
 .secondary:hover{background:#f4ecdd}
-.note{text-align:center;font:12px/1.6 Arial,sans-serif;color:#81796c;max-width:520px;margin:18px auto 0}
-footer{text-align:center;border-top:1px solid #dfd2bb;padding:20px 0 30px;color:#8a8174;font:11px/1.7 Arial,sans-serif}
-footer strong{color:var(--navy);letter-spacing:.08em}
-@media(max-width:470px){header{padding-top:26px}.hero{grid-template-columns:110px 1fr;gap:12px;padding:20px 5px 15px}.card{padding:12px}.name-wrap h2{font-size:24px}.section p{font-size:14px}.intro{padding:19px 16px}}
-@media print{body{background:white}.wrap{width:100%}header,.intro,.actions,.note,footer{display:none!important}.result{display:block!important;margin:0}.card{box-shadow:none;max-width:700px;margin:auto}}
+.ghost{border:1px solid transparent;background:transparent;color:#6f675a;text-decoration:underline;text-underline-offset:3px}
+
+.note{text-align:center;font:12px/1.65 Arial,sans-serif;color:#7d7567;max-width:560px;margin:16px auto 0}
+footer{text-align:center;border-top:1px solid #dfd2bb;padding:22px 0 34px;color:#82796b;font:11.5px/1.75 Arial,sans-serif}
+footer strong{color:var(--navy);letter-spacing:.09em}
+
+dialog{
+  border:1px solid var(--gold2);border-radius:22px;padding:24px;max-width:360px;width:calc(100% - 28px);
+  background:var(--paper);color:var(--ink);box-shadow:var(--shadow);text-align:center;
+}
+dialog::backdrop{background:rgba(15,23,38,.55)}
+dialog h3{margin:0 0 8px;color:var(--navy);font-weight:normal;font-size:22px}
+dialog p{margin:0 0 16px;font:13px/1.5 Arial,sans-serif;color:#645d52}
+dialog img{width:210px;height:210px;border-radius:14px;border:1px solid var(--line);background:#fff;padding:8px}
+
+@media print{
+  body{background:#fff}body::before,.intro,.actions,.note,footer,header .brand,.ghost{display:none!important}
+  .wrap{width:100%}.result{display:block!important;margin:0}.card{box-shadow:none;max-width:700px;margin:auto}
+}
 </style>
 </head>
 <body>
 <div class="wrap">
-<header>
-  <div class="brand"><div class="brand-mark">✦</div><span>Paróquia São Sebastião · Diocese de Petrópolis</span></div>
-  <div class="eyebrow">Uma inspiração para sua caminhada</div>
-  <h1>Seu Santo<br>para 2027</h1>
-  <p class="subtitle">Um santo, uma história de fé e uma intenção para caminhar com Deus durante todo o ano.</p>
-  <div class="rule">✧</div>
-</header>
-<main>
-  <section class="intro" id="intro">
-    <p>Deixe-se surpreender! Faça seu sorteio e descubra qual santo poderá inspirar suas orações, escolhas e atitudes em 2027.</p>
-    <button class="primary" id="drawBtn">✦ &nbsp; Descobrir meu santo</button>
-    <div class="hint">São 100 santos e santas para conhecer e ter como inspiração.</div>
-  </section>
+  <header>
+    <div class="brand"><div class="brand-mark">✦</div><span>Paróquia São Sebastião · Diocese de Petrópolis</span></div>
+    <div class="eyebrow">Uma inspiração para sua caminhada</div>
+    <h1>Seu Santo<br>para 2027</h1>
+    <p class="subtitle">Escaneie, reze e descubra um santo, uma história de fé e uma intenção para caminhar com Deus durante todo o ano.</p>
+    <div class="rule">✧</div>
+  </header>
 
-  <section class="result" id="result" aria-live="polite">
-    <article class="card" id="saintCard">
-      <div class="card-head">✦ &nbsp; SEU SANTO PARA 2027 &nbsp; ✦<span>UMA INSPIRAÇÃO PARA SUA FAMÍLIA</span></div>
-      <div class="hero">
-        <div class="art" id="saintArt"></div>
-        <div class="name-wrap">
-          <div class="overline">Seu santo do ano</div>
+  <main>
+    <section class="intro" id="intro">
+      <p>Deixe-se surpreender! Faça seu sorteio e descubra qual santo poderá inspirar suas orações, escolhas e atitudes em 2027.</p>
+      <button class="primary" id="drawBtn">✦ &nbsp; Descobrir meu santo</button>
+      <div class="hint" id="catalogHint">Santos e santas para conhecer e ter como inspiração · Sem cadastro.</div>
+    </section>
+
+    <section class="result" id="result" aria-live="polite">
+      <article class="card" id="saintCard">
+        <div class="card-head">✦ &nbsp; SEU SANTO PARA 2027 &nbsp; ✦<span>UMA INSPIRAÇÃO PARA SUA FAMÍLIA</span></div>
+        <div class="name-hero">
+          <span class="meta-pill" id="saintCategory">Intercessor do Ano</span>
           <h2 id="saintName"></h2>
-          <div class="tag">Um testemunho que pode iluminar seu caminho.</div>
+          <div class="tag">Um testemunho que pode iluminar seu caminho em 2027.</div>
         </div>
+        <section class="section"><h3>Breve história e testemunho</h3><p id="saintBio"></p></section>
+        <section class="section"><h3>Intenção espiritual para 2027</h3><p id="saintIntention"></p></section>
+        <div class="verse">
+          <div class="label">Palavra para meditar</div>
+          <strong id="saintVerse"></strong>
+          <p id="verseText"></p>
+        </div>
+        <div class="footnote">Que este santo seja uma inspiração em seu lar durante todo o ano. Reúna sua família, reserve um momento de oração e caminhem juntos na fé!</div>
+        <div class="signature">Paróquia São Sebastião · Diocese de Petrópolis</div>
+      </article>
+
+      <div class="actions">
+        <button class="secondary" id="shareBtn">↗ Compartilhar link</button>
+        <button class="secondary" id="copyBtn">Copiar oração</button>
+        <button class="secondary" id="printBtn">Salvar / Imprimir</button>
+        <button class="secondary" id="againBtn">Sortear outro</button>
       </div>
-      <section class="section"><h3>Breve história e testemunho</h3><p id="saintBio"></p></section>
-      <section class="section"><h3>Intenção espiritual para 2027</h3><p id="saintIntention"></p></section>
-      <div class="verse"><div class="label">Palavra para meditar</div><strong id="saintVerse"></strong><p id="verseText">Guarde esta Palavra no coração e permita que ela ilumine seus passos.</p></div>
-      <div class="footnote">Que este santo seja uma inspiração em seu lar durante todo o ano. Reúna sua família, reserve um momento de oração e caminhem juntos na fé!</div>
-      <div class="signature">Paróquia São Sebastião · Diocese de Petrópolis</div>
-    </article>
-    <div class="actions">
-      <button class="secondary" id="shareBtn">↗ Compartilhar</button>
-      <button class="secondary" id="copyBtn">Copiar mensagem</button>
-      <button class="secondary" id="againBtn">Sortear outro santo</button>
-    </div>
-  </section>
-  <p class="note">O sorteio é feito diretamente neste aparelho. Não é necessário cadastro e nenhum dado pessoal é solicitado.</p>
-</main>
-<footer><strong>PARÓQUIA SÃO SEBASTIÃO</strong><br>Diocese de Petrópolis · Piabetá – Magé/RJ<br>Que 2027 seja um ano de fé, esperança e caridade.</footer>
+    </section>
+
+    <p class="note">O sorteio acontece direto no seu aparelho. Se você abrir um link compartilhado, verá o mesmo santo para rezar em família.</p>
+  </main>
+
+  <footer>
+    <strong>PARÓQUIA SÃO SEBASTIÃO</strong><br>
+    Diocese de Petrópolis · Piabetá – Magé/RJ<br>
+    Que 2027 seja um ano de fé, esperança e caridade.<br>
+    <button class="ghost" id="qrBtn" type="button">Ver QR Code desta página</button>
+  </footer>
 </div>
+
+<dialog id="qrDialog">
+  <h3>QR Code · 2027</h3>
+  <p>Aponte a câmera para abrir esta página no celular.</p>
+  <img id="qrImg" alt="QR Code da página">
+  <div style="margin-top:14px">
+    <button class="secondary" id="closeQrBtn" type="button">Fechar</button>
+  </div>
+</dialog>
+
 <script>
-const SAINTS = [{"name":"Santo Antônio de Pádua","bio":"Franciscano conhecido pela pregação e pelo amor aos pobres.","intention":"Pela generosidade e pelo pão de cada dia.","verse":"Mt 6,33"},{"name":"São Francisco de Assis","bio":"Renunciou às riquezas para viver o Evangelho na simplicidade e na paz.","intention":"Pelo cuidado com a criação e pelos que mais precisam.","verse":"Mt 5,9"},{"name":"Santa Teresinha do Menino Jesus","bio":"Carmelita que ensinou o caminho da santidade nas pequenas coisas, com amor.","intention":"Pela confiança em Deus nas pequenas tarefas.","verse":"1Cor 13,13"},{"name":"São José","bio":"Esposo de Maria e guardião de Jesus, exemplo de silêncio, trabalho e fidelidade.","intention":"Pelas famílias, pelos trabalhadores e por quem busca emprego.","verse":"Mt 1,24"},{"name":"Nossa Senhora Aparecida","bio":"Mãe de Jesus e Padroeira do Brasil, sinal de esperança e amparo maternal.","intention":"Pelo Brasil, pela paz e pelas famílias.","verse":"Lc 1,38"},{"name":"Santa Rita de Cássia","bio":"Religiosa agostiniana, lembrada pela perseverança, oração e reconciliação.","intention":"Pelas causas difíceis e pela reconciliação familiar.","verse":"Lc 1,37"},{"name":"São Padre Pio","bio":"Frade capuchinho dedicado à oração, à confissão e ao cuidado das pessoas.","intention":"Pelos enfermos e por quem precisa de consolo.","verse":"Sl 34,18"},{"name":"Santa Dulce dos Pobres","bio":"Religiosa brasileira que dedicou a vida aos pobres e enfermos.","intention":"Pelos pobres, enfermos e profissionais da saúde.","verse":"Mt 25,40"},{"name":"São João Paulo II","bio":"Papa que anunciou o Evangelho com coragem e convidou o mundo a abrir as portas a Cristo.","intention":"Pelos jovens, pela Igreja e pela paz entre os povos.","verse":"Jo 14,27"},{"name":"Santa Teresa de Calcutá","bio":"Missionária que serviu Jesus nos mais pobres, com ternura e dedicação.","intention":"Pelos que vivem na solidão e no abandono.","verse":"Mt 25,35"},{"name":"São Bento","bio":"Abade que inspirou a vida monástica com oração, trabalho e discernimento.","intention":"Pela proteção das famílias e pela perseverança na fé.","verse":"Sl 91,2"},{"name":"Santa Clara de Assis","bio":"Discípula de São Francisco, viveu na simplicidade, oração e confiança em Deus.","intention":"Pela luz de Cristo em nossas escolhas.","verse":"Jo 8,12"},{"name":"São Sebastião","bio":"Mártir que permaneceu fiel a Cristo mesmo diante da perseguição.","intention":"Pela coragem na fé e pela proteção da comunidade.","verse":"Mt 10,22"},{"name":"Santa Cecília","bio":"Virgem e mártir, venerada como padroeira dos músicos e da música sacra.","intention":"Pelos músicos e por todos que anunciam a fé pela arte.","verse":"Sl 150,6"},{"name":"São Pedro","bio":"Apóstolo escolhido por Jesus para fortalecer os irmãos na fé.","intention":"Pelo Papa, pelos pastores e pela unidade da Igreja.","verse":"Lc 22,32"},{"name":"São Paulo Apóstolo","bio":"De perseguidor tornou-se missionário incansável do Evangelho.","intention":"Pela conversão do coração e pelo anúncio da Boa-Nova.","verse":"Fl 4,13"},{"name":"São João Batista","bio":"Profeta que preparou os caminhos do Senhor e apontou para Jesus.","intention":"Pela humildade e pela fidelidade à verdade.","verse":"Jo 3,30"},{"name":"São Lucas","bio":"Evangelista que anunciou a misericórdia de Deus e a vida de Jesus.","intention":"Pelos médicos, cuidadores e comunicadores.","verse":"Lc 1,37"},{"name":"São Marcos Evangelista","bio":"Evangelista que transmitiu a Boa-Nova de Jesus à comunidade cristã.","intention":"Pelo ardor missionário e pela evangelização.","verse":"Mc 16,15"},{"name":"São Mateus","bio":"Apóstolo e evangelista que deixou tudo para seguir Jesus.","intention":"Pelas pessoas que buscam um novo começo.","verse":"Mt 9,9"},{"name":"Santa Maria Madalena","bio":"Discípula de Jesus e primeira testemunha da Ressurreição junto ao sepulcro.","intention":"Pela esperança e pela fidelidade a Cristo.","verse":"Jo 20,18"},{"name":"Santo Agostinho","bio":"Bispo e doutor da Igreja, convertido após uma longa busca pela verdade.","intention":"Pela sabedoria e pela conversão sincera.","verse":"Sl 42,2"},{"name":"Santa Mônica","bio":"Mãe de Santo Agostinho, perseverou na oração por sua família.","intention":"Pelos pais que rezam por seus filhos.","verse":"Lc 18,1"},{"name":"São Tomás de Aquino","bio":"Doutor da Igreja que uniu fé, razão e amor à verdade.","intention":"Pelos estudantes, professores e pesquisadores.","verse":"Sb 7,7"},{"name":"Santa Catarina de Sena","bio":"Doutora da Igreja, testemunhou a fé com coragem, oração e serviço.","intention":"Pela unidade da Igreja e pela paz.","verse":"Ef 4,3"},{"name":"São Domingos de Gusmão","bio":"Fundador dos dominicanos, dedicou-se à pregação e à oração.","intention":"Pelos missionários e pregadores do Evangelho.","verse":"Rm 10,15"},{"name":"São Francisco Xavier","bio":"Missionário jesuíta que levou o Evangelho a muitos povos.","intention":"Pelos missionários e pelas comunidades distantes.","verse":"Is 52,7"},{"name":"Santo Inácio de Loyola","bio":"Fundador dos jesuítas, ensinou a buscar e encontrar Deus em todas as coisas.","intention":"Pelo discernimento e pelas decisões importantes.","verse":"Rm 12,2"},{"name":"São João Bosco","bio":"Sacerdote que dedicou sua vida à educação e à evangelização dos jovens.","intention":"Pelos jovens, educadores e famílias.","verse":"Pr 22,6"},{"name":"Santa Gianna Beretta Molla","bio":"Médica e mãe, testemunhou o amor à vida e à família.","intention":"Pela defesa da vida e pelas mães.","verse":"Jo 10,10"},{"name":"São Maximiliano Kolbe","bio":"Franciscano que ofereceu a própria vida por um pai de família em Auschwitz.","intention":"Pela caridade, coragem e amor ao próximo.","verse":"Jo 15,13"},{"name":"Santa Josefina Bakhita","bio":"Religiosa sudanesa que encontrou em Deus a liberdade e a dignidade.","intention":"Pelas vítimas da violência e por quem busca liberdade.","verse":"Gl 5,1"},{"name":"São Carlo Acutis","bio":"Jovem apaixonado pela Eucaristia, usou a tecnologia para evangelizar.","intention":"Pelos jovens e pelo bom uso da internet.","verse":"Jo 6,35"},{"name":"São Pier Giorgio Frassati","bio":"Jovem leigo que uniu alegria, amizade, oração e serviço aos pobres.","intention":"Pelos jovens e pelos que vivem a caridade.","verse":"Mt 5,16"},{"name":"Santa Isabel da Hungria","bio":"Princesa que dedicou seus bens e sua vida aos pobres e doentes.","intention":"Pelos necessitados e por quem partilha seus bens.","verse":"Lc 6,38"},{"name":"São Vicente de Paulo","bio":"Sacerdote que organizou o serviço aos pobres e enfermos.","intention":"Pelas obras de caridade e pelos voluntários.","verse":"1Jo 3,18"},{"name":"Santa Luísa de Marillac","bio":"Co-fundadora das Filhas da Caridade, serviu os pobres com organização e ternura.","intention":"Pelos cuidadores e servidores da caridade.","verse":"Cl 3,23"},{"name":"São Oscar Romero","bio":"Arcebispo que defendeu a dignidade humana e a justiça, permanecendo fiel ao Evangelho.","intention":"Pelos que sofrem injustiça e pelos defensores da paz.","verse":"Is 1,17"},{"name":"São José de Anchieta","bio":"Missionário jesuíta que anunciou o Evangelho no Brasil e dedicou-se à educação.","intention":"Pelos educadores e pela missão no Brasil.","verse":"Mc 16,15"},{"name":"Santa Paulina do Coração Agonizante de Jesus","bio":"Religiosa que serviu os pobres e enfermos com humildade no Brasil.","intention":"Pelos doentes e pelas pessoas que cuidam deles.","verse":"Mt 11,28"},{"name":"São Roque","bio":"Peregrino que cuidou dos doentes durante epidemias.","intention":"Pelos enfermos e por quem trabalha no cuidado da saúde.","verse":"Mt 10,8"},{"name":"Santa Edwiges","bio":"Dedicou-se aos pobres e ajudou pessoas endividadas e necessitadas.","intention":"Por quem enfrenta dificuldades financeiras.","verse":"Mt 6,25"},{"name":"São Lourenço","bio":"Diácono e mártir que serviu os pobres, a quem chamava de tesouro da Igreja.","intention":"Pelos diáconos e pelo serviço aos pobres.","verse":"At 20,35"},{"name":"Santa Inês","bio":"Jovem mártir que permaneceu firme em sua fé e consagração a Cristo.","intention":"Pelos adolescentes e jovens que enfrentam desafios.","verse":"1Tm 4,12"},{"name":"São Jorge","bio":"Mártir venerado pela coragem e fidelidade a Cristo.","intention":"Pela coragem diante das dificuldades e pelo bem.","verse":"Ef 6,11"},{"name":"São Miguel Arcanjo","bio":"Arcanjo que, na tradição bíblica, defende o povo de Deus contra o mal.","intention":"Pela proteção espiritual e pela paz.","verse":"Dn 12,1"},{"name":"São Gabriel Arcanjo","bio":"Mensageiro de Deus que anunciou a Maria o nascimento de Jesus.","intention":"Pela escuta da Palavra e pela disponibilidade a Deus.","verse":"Lc 1,38"},{"name":"São Rafael Arcanjo","bio":"Arcanjo associado à cura e à proteção na caminhada de Tobias.","intention":"Pelos viajantes e por quem precisa de cura.","verse":"Tb 12,15"},{"name":"Santa Ana","bio":"Mãe de Maria, venerada como exemplo de fé e cuidado familiar.","intention":"Pelos avós e pelas famílias.","verse":"Sl 128,1"},{"name":"São Joaquim","bio":"Pai de Maria, lembrado pela tradição como homem justo e fiel.","intention":"Pelos pais e avós, para que transmitam a fé.","verse":"Dt 6,6-7"},{"name":"Nossa Senhora de Fátima","bio":"Maria que, em Fátima, chamou à oração, à conversão e à paz.","intention":"Pela paz no mundo e pela conversão dos corações.","verse":"Lc 1,46"},{"name":"Nossa Senhora de Lourdes","bio":"Maria que se manifestou a Bernadette, tornando Lourdes lugar de oração e esperança.","intention":"Pelos enfermos e por quem peregrina em busca de esperança.","verse":"Lc 1,45"},{"name":"Nossa Senhora do Carmo","bio":"Maria venerada sob o título do Carmo, sinal de proteção e vida de oração.","intention":"Pela perseverança na oração e pela proteção das famílias.","verse":"Lc 1,48"},{"name":"Nossa Senhora das Dores","bio":"Maria que permaneceu junto à cruz, unida ao sofrimento de seu Filho.","intention":"Por quem sofre e por quem perdeu alguém querido.","verse":"Jo 19,25"},{"name":"São Luís Gonzaga","bio":"Jovem jesuíta que serviu os doentes com generosidade e pureza de coração.","intention":"Pelos jovens e por quem serve os enfermos.","verse":"Mt 5,8"},{"name":"São Tarcísio","bio":"Jovem mártir lembrado por sua devoção à Eucaristia.","intention":"Pelas crianças, coroinhas e ministros da Eucaristia.","verse":"Jo 6,51"},{"name":"São João Maria Vianney","bio":"Cura d'Ars, sacerdote conhecido pela oração e dedicação ao sacramento da Reconciliação.","intention":"Pelos sacerdotes e pelas vocações.","verse":"Jo 20,23"},{"name":"Santa Faustina Kowalska","bio":"Religiosa que difundiu a mensagem da confiança na misericórdia divina.","intention":"Pela confiança na misericórdia de Deus.","verse":"Lc 6,36"},{"name":"São João da Cruz","bio":"Carmelita e doutor da Igreja, mestre da vida espiritual e da união com Deus.","intention":"Pela profundidade da oração e pela confiança.","verse":"Sl 63,2"},{"name":"Santa Teresa de Ávila","bio":"Doutora da Igreja que ensinou a amizade com Deus na oração.","intention":"Pela vida de oração e pelo fortalecimento da fé.","verse":"Jo 15,4"},{"name":"São Filipe Néri","bio":"Sacerdote conhecido pela alegria, humildade e dedicação aos jovens.","intention":"Pela alegria cristã e pela unidade comunitária.","verse":"Fl 4,4"},{"name":"São Camilo de Léllis","bio":"Fundador dos camilianos, dedicou-se ao cuidado dos enfermos.","intention":"Pelos profissionais da saúde e pelos hospitais.","verse":"Mt 25,36"},{"name":"São Martinho de Lima","bio":"Religioso dominicano que serviu os pobres e cuidou dos doentes.","intention":"Pela humildade e pelo respeito a todas as pessoas.","verse":"Lc 10,27"},{"name":"Santa Brígida da Suécia","bio":"Mãe e religiosa, dedicou-se à oração e à renovação da vida cristã.","intention":"Pelas famílias e pela unidade dos cristãos.","verse":"Ef 4,3"},{"name":"São Pio X","bio":"Papa que promoveu a vida eucarística e a formação cristã.","intention":"Pela catequese e pela participação na Eucaristia.","verse":"Jo 6,56"},{"name":"São João XXIII","bio":"Papa que convocou o Concílio Vaticano II e incentivou a paz e o diálogo.","intention":"Pelo diálogo, pela paz e pela renovação da Igreja.","verse":"Jo 13,34"},{"name":"São Paulo VI","bio":"Papa que conduziu a Igreja em tempos de renovação e diálogo missionário.","intention":"Pela missão evangelizadora e pela unidade da Igreja.","verse":"Jo 17,21"},{"name":"São João Henrique Newman","bio":"Cardeal e doutor da Igreja, buscou a verdade com consciência e fé.","intention":"Pela busca sincera da verdade.","verse":"Jo 8,32"},{"name":"São André","bio":"Apóstolo que levou seu irmão Pedro até Jesus.","intention":"Pelas vocações e por quem aproxima pessoas de Cristo.","verse":"Jo 1,41"},{"name":"São Tiago Maior","bio":"Apóstolo de Jesus, testemunha da fé até o martírio.","intention":"Pela coragem de seguir Jesus com fidelidade.","verse":"Lc 9,23"},{"name":"São Filipe Apóstolo","bio":"Discípulo que convidou Natanael a conhecer Jesus.","intention":"Pelo espírito missionário e pela amizade.","verse":"Jo 1,46"},{"name":"São Bartolomeu","bio":"Apóstolo lembrado por sua sinceridade e fidelidade a Cristo.","intention":"Pela verdade e pela coerência de vida.","verse":"Jo 1,47"},{"name":"São Tomé Apóstolo","bio":"Apóstolo que professou sua fé no Cristo ressuscitado.","intention":"Por quem procura respostas e deseja fortalecer a fé.","verse":"Jo 20,28"},{"name":"São Judas Tadeu","bio":"Apóstolo venerado como intercessor nas causas difíceis.","intention":"Pela esperança nas situações que parecem impossíveis.","verse":"Rm 12,12"},{"name":"São Simão Apóstolo","bio":"Apóstolo chamado por Jesus para fazer parte dos Doze.","intention":"Pela fidelidade à missão recebida de Deus.","verse":"1Cor 15,58"},{"name":"São Matias Apóstolo","bio":"Escolhido para integrar o grupo dos Doze após a Ressurreição.","intention":"Pela perseverança e disponibilidade ao chamado de Deus.","verse":"At 1,26"},{"name":"Santo Estevão","bio":"Primeiro mártir cristão, testemunhou Jesus com coragem e perdão.","intention":"Pelos que são perseguidos por causa da fé.","verse":"At 7,60"},{"name":"São Barnabé","bio":"Missionário que encorajou a comunidade e apoiou a missão de Paulo.","intention":"Pelos animadores de comunidade e missionários.","verse":"At 11,23"},{"name":"São Policarpo","bio":"Bispo e mártir dos primeiros séculos, fiel a Cristo até o fim.","intention":"Pela firmeza da fé em tempos difíceis.","verse":"Ap 2,10"},{"name":"Santo Inácio de Antioquia","bio":"Bispo e mártir que testemunhou seu amor a Cristo e à Igreja.","intention":"Pela unidade das comunidades cristãs.","verse":"Ef 4,4"},{"name":"São Justino","bio":"Filósofo e mártir que defendeu a fé cristã com inteligência e coragem.","intention":"Pelo diálogo entre fé, cultura e razão.","verse":"1Pd 3,15"},{"name":"Santo Irineu de Lyon","bio":"Bispo e doutor da Igreja que defendeu a fé apostólica.","intention":"Pela unidade e pela fidelidade ao Evangelho.","verse":"2Ts 2,15"},{"name":"São Bento José Labre","bio":"Peregrino que viveu na pobreza e na confiança na providência divina.","intention":"Pelos moradores de rua e pelos marginalizados.","verse":"Mt 5,3"},{"name":"Santa Catarina Labouré","bio":"Religiosa que recebeu a missão de difundir a Medalha Milagrosa.","intention":"Pela confiança em Maria e pela caridade.","verse":"Lc 1,49"},{"name":"São André Bessette","bio":"Irmão religioso conhecido pela humildade e devoção a São José.","intention":"Pelos humildes e pelos que buscam consolo.","verse":"Mt 11,29"},{"name":"Santa Bernadette Soubirous","bio":"Jovem que testemunhou as aparições de Nossa Senhora em Lourdes.","intention":"Pela simplicidade, humildade e confiança em Deus.","verse":"Mt 5,8"},{"name":"São Charbel Makhlouf","bio":"Monge maronita que viveu em oração, silêncio e contemplação.","intention":"Pela paz interior e pela vida de oração.","verse":"Sl 46,11"},{"name":"Santa Teresa Benedita da Cruz (Edith Stein)","bio":"Filósofa e carmelita que testemunhou a fé até o martírio.","intention":"Pelos que buscam a verdade e pela paz entre os povos.","verse":"Jo 14,6"},{"name":"São Nuno de Santa Maria","bio":"Militar português que se tornou carmelita e viveu com humildade.","intention":"Pela conversão e pelo uso da vida a serviço do bem.","verse":"Mt 20,26"},{"name":"Santa Isabel de Portugal","bio":"Rainha que trabalhou pela paz e cuidou dos pobres.","intention":"Pela reconciliação e pela paz nas famílias.","verse":"Mt 5,9"},{"name":"São Geraldo Majella","bio":"Irmão redentorista conhecido pela simplicidade e serviço aos necessitados.","intention":"Pelas mães, gestantes e crianças.","verse":"Sl 127,3"},{"name":"Santa Maria Goretti","bio":"Jovem mártir que testemunhou o perdão e a dignidade humana.","intention":"Pelos jovens e por quem sofreu violência.","verse":"Mt 5,7"},{"name":"São Domingos Sávio","bio":"Adolescente aluno de Dom Bosco, exemplo de alegria e vida cristã.","intention":"Pelas crianças e adolescentes na caminhada da fé.","verse":"1Tm 4,12"},{"name":"Santa Rosa de Lima","bio":"Primeira santa canonizada das Américas, viveu em oração e caridade.","intention":"Pela América Latina e pelos que vivem com simplicidade.","verse":"Mt 6,6"},{"name":"São Cristóvão","bio":"Santo popularmente invocado como protetor dos viajantes.","intention":"Pelos motoristas, viajantes e por todos nas estradas.","verse":"Sl 121,8"},{"name":"São Floriano","bio":"Mártir venerado como protetor contra incêndios e padroeiro dos bombeiros.","intention":"Pelos bombeiros e por quem arrisca a vida para salvar.","verse":"Jo 15,13"},{"name":"Santa Bárbara","bio":"Virgem e mártir, testemunhou sua fé em Cristo diante da perseguição.","intention":"Pela coragem e proteção nas adversidades.","verse":"Sl 18,3"},{"name":"São Brás","bio":"Bispo e mártir venerado como intercessor nas enfermidades da garganta.","intention":"Pelos enfermos e por quem precisa de alívio.","verse":"Sl 103,3"},{"name":"São Nicolau","bio":"Bispo conhecido pela generosidade e cuidado com os necessitados.","intention":"Pela partilha, pelas crianças e pelas famílias.","verse":"At 20,35"},{"name":"São Patrício","bio":"Missionário que anunciou o Evangelho na Irlanda.","intention":"Pelos missionários e pela evangelização dos povos.","verse":"Mt 28,19"}];
+const EXTRA_SAINTS = [
+  {name:"Nossa Senhora das Graças",category:"Devoção Mariana",bio:"Virgem Maria que derrama graças sobre os que recorrem à sua intercessão com confiança.",intention:"Pela confiança filial em Maria e pelas famílias.",verse:"Lc 1,28"},
+  {name:"São Bento de Núrsia",category:"Vida Monástica",bio:"Pai do monaquismo ocidental, ensinou o equilíbrio entre oração e trabalho.",intention:"Pela paz no lar e discernimento.",verse:"Sl 91,2"},
+  {name:"Santa Catarina de Alexandria",category:"Sabedoria e Fé",bio:"Mártir conhecida pela firmeza intelectual e fidelidade a Cristo.",intention:"Por estudantes e defensores da verdade.",verse:"1Pd 3,15"},
+  {name:"São Frei Galvão",category:"Santidade Brasileira",bio:"Primeiro santo nascido no Brasil, frade franciscano de vida humilde e caridosa.",intention:"Pela saúde das famílias e pelos enfermos.",verse:"Mt 25,40"},
+  {name:"Bem-aventurada Lindalva Justo de Oliveira",category:"Juventude e Serviço",bio:"Jovem consagrada que testemunhou o amor a Deus no cuidado aos idosos.",intention:"Pela juventude e pela vocação ao serviço.",verse:"Jo 15,13"},
+  {name:"São João Evangelista",category:"Discipulado",bio:"O discípulo amado que guardou os ensinamentos do amor fraterno.",intention:"Pela unidade e pelo amor na comunidade.",verse:"Jo 13,34"},
+  {name:"Santa Joana d'Arc",category:"Coragem",bio:"Jovem de fé simples e corajosa diante de grandes provações.",intention:"Por coragem para fazer o bem.",verse:"Js 1,9"},
+  {name:"São José Moscati",category:"Medicina e Fé",bio:"Médico e professor que uniu ciência, humildade e compaixão pelos pobres.",intention:"Pelos médicos, pacientes e hospitais.",verse:"Mt 25,36"},
+  {name:"Santa Marta",category:"Hospitalidade",bio:"Amiga de Jesus, exemplo de acolhida, fé confiante e serviço.",intention:"Por quem acolhe e serve na paróquia.",verse:"Lc 10,38"},
+  {name:"São Martinho de Tours",category:"Partilha",bio:"Soldado que partilhou seu manto com um mendigo e tornou-se bispo.",intention:"Pela generosidade e justiça social.",verse:"Lc 6,38"},
+  {name:"Nossa Senhora do Perpétuo Socorro",category:"Amparo",bio:"Ícone mariano que recorda o auxílio constante de Deus nas tempestades.",intention:"Por quem atravessa momentos de aflição.",verse:"Sl 46,10"},
+  {name:"São Francisco de Sales",category:"Mansidão",bio:"Bispo que ensinou a santidade no dia a dia com doçura e paciência.",intention:"Por paciência, diálogo e mansidão.",verse:"Mt 11,29"}
+];
+
+const BASE_SAINTS = [{"name":"Santo Antônio de Pádua","bio":"Franciscano conhecido pela pregação e pelo amor aos pobres.","intention":"Pela generosidade e pelo pão de cada dia.","verse":"Mt 6,33"},{"name":"São Francisco de Assis","bio":"Renunciou às riquezas para viver o Evangelho na simplicidade e na paz.","intention":"Pelo cuidado com a criação e pelos que mais precisam.","verse":"Mt 5,9"},{"name":"Santa Teresinha do Menino Jesus","bio":"Carmelita que ensinou o caminho da santidade nas pequenas coisas, com amor.","intention":"Pela confiança em Deus nas pequenas tarefas.","verse":"1Cor 13,13"},{"name":"São José","bio":"Esposo de Maria e guardião de Jesus, exemplo de silêncio, trabalho e fidelidade.","intention":"Pelas famílias, pelos trabalhadores e por quem busca emprego.","verse":"Mt 1,24"},{"name":"Nossa Senhora Aparecida","bio":"Mãe de Jesus e Padroeira do Brasil, sinal de esperança e amparo maternal.","intention":"Pelo Brasil, pela paz e pelas famílias.","verse":"Lc 1,38"},{"name":"Santa Rita de Cássia","bio":"Religiosa agostiniana, lembrada pela perseverança, oração e reconciliação.","intention":"Pelas causas difíceis e pela reconciliação familiar.","verse":"Lc 1,37"},{"name":"São Padre Pio","bio":"Frade capuchinho dedicado à oração, à confissão e ao cuidado das pessoas.","intention":"Pelos enfermos e por quem precisa de consolo.","verse":"Sl 34,18"},{"name":"Santa Dulce dos Pobres","bio":"Religiosa brasileira que dedicou a vida aos pobres e enfermos.","intention":"Pelos pobres, enfermos e profissionais da saúde.","verse":"Mt 25,40"},{"name":"São João Paulo II","bio":"Papa que anunciou o Evangelho com coragem e convidou o mundo a abrir as portas a Cristo.","intention":"Pelos jovens, pela Igreja e pela paz entre os povos.","verse":"Jo 14,27"},{"name":"Santa Teresa de Calcutá","bio":"Missionária que serviu Jesus nos mais pobres, com ternura e dedicação.","intention":"Pelos que vivem na solidão e no abandono.","verse":"Mt 25,35"},{"name":"São Bento","bio":"Abade que inspirou a vida monástica com oração, trabalho e discernimento.","intention":"Pela proteção das famílias e pela perseverança na fé.","verse":"Sl 91,2"},{"name":"Santa Clara de Assis","bio":"Discípula de São Francisco, viveu na simplicidade, oração e confiança em Deus.","intention":"Pela luz de Cristo em nossas escolhas.","verse":"Jo 8,12"},{"name":"São Sebastião","bio":"Mártir que permaneceu fiel a Cristo mesmo diante da perseguição.","intention":"Pela coragem na fé e pela proteção da comunidade.","verse":"Mt 10,22"},{"name":"Santa Cecília","bio":"Virgem e mártir, venerada como padroeira dos músicos e da música sacra.","intention":"Pelos músicos e por todos que anunciam a fé pela arte.","verse":"Sl 150,6"},{"name":"São Pedro","bio":"Apóstolo escolhido por Jesus para fortalecer os irmãos na fé.","intention":"Pelo Papa, pelos pastores e pela unidade da Igreja.","verse":"Lc 22,32"},{"name":"São Paulo Apóstolo","bio":"De perseguidor tornou-se missionário incansável do Evangelho.","intention":"Pela conversão do coração e pelo anúncio da Boa-Nova.","verse":"Fl 4,13"},{"name":"São João Batista","bio":"Profeta que preparou os caminhos do Senhor e apontou para Jesus.","intention":"Pela humildade e pela fidelidade à verdade.","verse":"Jo 3,30"},{"name":"São Lucas","bio":"Evangelista que anunciou a misericórdia de Deus e a vida de Jesus.","intention":"Pelos médicos, cuidadores e comunicadores.","verse":"Lc 1,37"},{"name":"São Marcos Evangelista","bio":"Evangelista que transmitiu a Boa-Nova de Jesus à comunidade cristã.","intention":"Pelo ardor missionário e pela evangelização.","verse":"Mc 16,15"},{"name":"São Mateus","bio":"Apóstolo e evangelista que deixou tudo para seguir Jesus.","intention":"Pelas pessoas que buscam um novo começo.","verse":"Mt 9,9"},{"name":"Santa Maria Madalena","bio":"Discípula de Jesus e primeira testemunha da Ressurreição junto ao sepulcro.","intention":"Pela esperança e pela fidelidade a Cristo.","verse":"Jo 20,18"},{"name":"Santo Agostinho","bio":"Bispo e doutor da Igreja, convertido após uma longa busca pela verdade.","intention":"Pela sabedoria e pela conversão sincera.","verse":"Sl 42,2"},{"name":"Santa Mônica","bio":"Mãe de Santo Agostinho, perseverou na oração por sua família.","intention":"Pelos pais que rezam por seus filhos.","verse":"Lc 18,1"},{"name":"São Tomás de Aquino","bio":"Doutor da Igreja que uniu fé, razão e amor à verdade.","intention":"Pelos estudantes, professores e pesquisadores.","verse":"Sb 7,7"},{"name":"Santa Catarina de Sena","bio":"Doutora da Igreja, testemunhou a fé com coragem, oração e serviço.","intention":"Pela unidade da Igreja e pela paz.","verse":"Ef 4,3"},{"name":"São Domingos de Gusmão","bio":"Fundador dos dominicanos, dedicou-se à pregação e à oração.","intention":"Pelos missionários e pregadores do Evangelho.","verse":"Rm 10,15"},{"name":"São Francisco Xavier","bio":"Missionário jesuíta que levou o Evangelho a muitos povos.","intention":"Pelos missionários e pelas comunidades distantes.","verse":"Is 52,7"},{"name":"Santo Inácio de Loyola","bio":"Fundador dos jesuítas, ensinou a buscar e encontrar Deus em todas as coisas.","intention":"Pelo discernimento e pelas decisões importantes.","verse":"Rm 12,2"},{"name":"São João Bosco","bio":"Sacerdote que dedicou sua vida à educação e à evangelização dos jovens.","intention":"Pelos jovens, educadores e famílias.","verse":"Pr 22,6"},{"name":"Santa Gianna Beretta Molla","bio":"Médica e mãe, testemunhou o amor à vida e à família.","intention":"Pela defesa da vida e pelas mães.","verse":"Jo 10,10"},{"name":"São Maximiliano Kolbe","bio":"Franciscano que ofereceu a própria vida por um pai de família em Auschwitz.","intention":"Pela caridade, coragem e amor ao próximo.","verse":"Jo 15,13"},{"name":"Santa Josefina Bakhita","bio":"Religiosa sudanesa que encontrou em Deus a liberdade e a dignidade.","intention":"Pelas vítimas da violência e por quem busca liberdade.","verse":"Gl 5,1"},{"name":"São Carlo Acutis","bio":"Jovem apaixonado pela Eucaristia, usou a tecnologia para evangelizar.","intention":"Pelos jovens e pelo bom uso da internet.","verse":"Jo 6,35"},{"name":"São Pier Giorgio Frassati","bio":"Jovem leigo que uniu alegria, amizade, oração e serviço aos pobres.","intention":"Pelos jovens e pelos que vivem a caridade.","verse":"Mt 5,16"},{"name":"Santa Isabel da Hungria","bio":"Princesa que dedicou seus bens e sua vida aos pobres e doentes.","intention":"Pelos necessitados e por quem partilha seus bens.","verse":"Lc 6,38"},{"name":"São Vicente de Paulo","bio":"Sacerdote que organizou o serviço aos pobres e enfermos.","intention":"Pelas obras de caridade e pelos voluntários.","verse":"1Jo 3,18"},{"name":"Santa Luísa de Marillac","bio":"Co-fundadora das Filhas da Caridade, serviu os pobres com organização e ternura.","intention":"Pelos cuidadores e servidores da caridade.","verse":"Cl 3,23"},{"name":"São Oscar Romero","bio":"Arcebispo que defendeu a dignidade humana e a justiça, permanecendo fiel ao Evangelho.","intention":"Pelos que sofrem injustiça e pelos defensores da paz.","verse":"Is 1,17"},{"name":"São José de Anchieta","bio":"Missionário jesuíta que anunciou o Evangelho no Brasil e dedicou-se à educação.","intention":"Pelos educadores e pela missão no Brasil.","verse":"Mc 16,15"},{"name":"Santa Paulina do Coração Agonizante de Jesus","bio":"Religiosa que serviu os pobres e enfermos com humildade no Brasil.","intention":"Pelos doentes e pelas pessoas que cuidam deles.","verse":"Mt 11,28"},{"name":"São Roque","bio":"Peregrino que cuidou dos doentes durante epidemias.","intention":"Pelos enfermos e por quem trabalha no cuidado da saúde.","verse":"Mt 10,8"},{"name":"Santa Edwiges","bio":"Dedicou-se aos pobres e ajudou pessoas endividadas e necessitadas.","intention":"Por quem enfrenta dificuldades financeiras.","verse":"Mt 6,25"},{"name":"São Lourenço","bio":"Diácono e mártir que serviu os pobres, a quem chamava de tesouro da Igreja.","intention":"Pelos diáconos e pelo serviço aos pobres.","verse":"At 20,35"},{"name":"Santa Inês","bio":"Jovem mártir que permaneceu firme em sua fé e consagração a Cristo.","intention":"Pelos adolescentes e jovens que enfrentam desafios.","verse":"1Tm 4,12"},{"name":"São Jorge","bio":"Mártir venerado pela coragem e fidelidade a Cristo.","intention":"Pela coragem diante das dificuldades e pelo bem.","verse":"Ef 6,11"},{"name":"São Miguel Arcanjo","bio":"Arcanjo que, na tradição bíblica, defende o povo de Deus contra o mal.","intention":"Pela proteção espiritual e pela paz.","verse":"Dn 12,1"},{"name":"São Gabriel Arcanjo","bio":"Mensageiro de Deus que anunciou a Maria o nascimento de Jesus.","intention":"Pela escuta da Palavra e pela disponibilidade a Deus.","verse":"Lc 1,38"},{"name":"São Rafael Arcanjo","bio":"Arcanjo associado à cura e à proteção na caminhada de Tobias.","intention":"Pelos viajantes e por quem precisa de cura.","verse":"Tb 12,15"},{"name":"Santa Ana","bio":"Mãe de Maria, venerada como exemplo de fé e cuidado familiar.","intention":"Pelos avós e pelas famílias.","verse":"Sl 128,1"},{"name":"São Joaquim","bio":"Pai de Maria, lembrado pela tradição como homem justo e fiel.","intention":"Pelos pais e avós, para que transmitam a fé.","verse":"Dt 6,6-7"},{"name":"Nossa Senhora de Fátima","bio":"Maria que, em Fátima, chamou à oração, à conversão e à paz.","intention":"Pela paz no mundo e pela conversão dos corações.","verse":"Lc 1,46"},{"name":"Nossa Senhora de Lourdes","bio":"Maria que se manifestou a Bernadette, tornando Lourdes lugar de oração e esperança.","intention":"Pelos enfermos e por quem peregrina em busca de esperança.","verse":"Lc 1,45"},{"name":"Nossa Senhora do Carmo","bio":"Maria venerada sob o título do Carmo, sinal de proteção e vida de oração.","intention":"Pela perseverança na oração e pela proteção das famílias.","verse":"Lc 1,48"},{"name":"Nossa Senhora das Dores","bio":"Maria que permaneceu junto à cruz, unida ao sofrimento de seu Filho.","intention":"Por quem sofre e por quem perdeu alguém querido.","verse":"Jo 19,25"},{"name":"São Luís Gonzaga","bio":"Jovem jesuíta que serviu os doentes com generosidade e pureza de coração.","intention":"Pelos jovens e por quem serve os enfermos.","verse":"Mt 5,8"},{"name":"São Tarcísio","bio":"Jovem mártir lembrado por sua devoção à Eucaristia.","intention":"Pelas crianças, coroinhas e ministros da Eucaristia.","verse":"Jo 6,51"},{"name":"São João Maria Vianney","bio":"Cura d'Ars, sacerdote conhecido pela oração e dedicação ao sacramento da Reconciliação.","intention":"Pelos sacerdotes e pelas vocações.","verse":"Jo 20,23"},{"name":"Santa Faustina Kowalska","bio":"Religiosa que difundiu a mensagem da confiança na misericórdia divina.","intention":"Pela confiança na misericórdia de Deus.","verse":"Lc 6,36"},{"name":"São João da Cruz","bio":"Carmelita e doutor da Igreja, mestre da vida espiritual e da união com Deus.","intention":"Pela profundidade da oração e pela confiança.","verse":"Sl 63,2"},{"name":"Santa Teresa de Ávila","bio":"Doutora da Igreja que ensinou a amizade com Deus na oração.","intention":"Pela vida de oração e pelo fortalecimento da fé.","verse":"Jo 15,4"},{"name":"São Filipe Néri","bio":"Sacerdote conhecido pela alegria, humildade e dedicação aos jovens.","intention":"Pela alegria cristã e pela unidade comunitária.","verse":"Fl 4,4"},{"name":"São Camilo de Léllis","bio":"Fundador dos camilianos, dedicou-se ao cuidado dos enfermos.","intention":"Pelos profissionais da saúde e pelos hospitais.","verse":"Mt 25,36"},{"name":"São Martinho de Lima","bio":"Religioso dominicano que serviu os pobres e cuidou dos doentes.","intention":"Pela humildade e pelo respeito a todas as pessoas.","verse":"Lc 10,27"},{"name":"Santa Brígida da Suécia","bio":"Mãe e religiosa, dedicou-se à oração e à renovação da vida cristã.","intention":"Pelas famílias e pela unidade dos cristãos.","verse":"Ef 4,3"},{"name":"São Pio X","bio":"Papa que promoveu a vida eucarística e a formação cristã.","intention":"Pela catequese e pela participação na Eucaristia.","verse":"Jo 6,56"},{"name":"São João XXIII","bio":"Papa que convocou o Concílio Vaticano II e incentivou a paz e o diálogo.","intention":"Pelo diálogo, pela paz e pela renovação da Igreja.","verse":"Jo 13,34"},{"name":"São Paulo VI","bio":"Papa que conduziu a Igreja em tempos de renovação e diálogo missionário.","intention":"Pela missão evangelizadora e pela unidade da Igreja.","verse":"Jo 17,21"},{"name":"São João Henrique Newman","bio":"Cardeal e doutor da Igreja, buscou a verdade com consciência e fé.","intention":"Pela busca sincera da verdade.","verse":"Jo 8,32"},{"name":"São André","bio":"Apóstolo que levou seu irmão Pedro até Jesus.","intention":"Pelas vocações e por quem aproxima pessoas de Cristo.","verse":"Jo 1,41"},{"name":"São Tiago Maior","bio":"Apóstolo de Jesus, testemunha da fé até o martírio.","intention":"Pela coragem de seguir Jesus com fidelidade.","verse":"Lc 9,23"},{"name":"São Filipe Apóstolo","bio":"Discípulo que convidou Natanael a conhecer Jesus.","intention":"Pelo espírito missionário e pela amizade.","verse":"Jo 1,46"},{"name":"São Bartolomeu","bio":"Apóstolo lembrado por sua sinceridade e fidelidade a Cristo.","intention":"Pela verdade e pela coerência de vida.","verse":"Jo 1,47"},{"name":"São Tomé Apóstolo","bio":"Apóstolo que professou sua fé no Cristo ressuscitado.","intention":"Por quem procura respostas e deseja fortalecer a fé.","verse":"Jo 20,28"},{"name":"São Judas Tadeu","bio":"Apóstolo venerado como intercessor nas causas difíceis.","intention":"Pela esperança nas situações que parecem impossíveis.","verse":"Rm 12,12"},{"name":"São Simão Apóstolo","bio":"Apóstolo chamado por Jesus para fazer parte dos Doze.","intention":"Pela fidelidade à missão recebida de Deus.","verse":"1Cor 15,58"},{"name":"São Matias Apóstolo","bio":"Escolhido para integrar o grupo dos Doze após a Ressurreição.","intention":"Pela perseverança e disponibilidade ao chamado de Deus.","verse":"At 1,26"},{"name":"Santo Estevão","bio":"Primeiro mártir cristão, testemunhou Jesus com coragem e perdão.","intention":"Pelos que são perseguidos por causa da fé.","verse":"At 7,60"},{"name":"São Barnabé","bio":"Missionário que encorajou a comunidade e apoiou a missão de Paulo.","intention":"Pelos animadores de comunidade e missionários.","verse":"At 11,23"},{"name":"São Policarpo","bio":"Bispo e mártir dos primeiros séculos, fiel a Cristo até o fim.","intention":"Pela firmeza da fé em tempos difíceis.","verse":"Ap 2,10"},{"name":"Santo Inácio de Antioquia","bio":"Bispo e mártir que testemunhou seu amor a Cristo e à Igreja.","intention":"Pela unidade das comunidades cristãs.","verse":"Ef 4,4"},{"name":"São Justino","bio":"Filósofo e mártir que defendeu a fé cristã com inteligência e coragem.","intention":"Pelo diálogo entre fé, cultura e razão.","verse":"1Pd 3,15"},{"name":"Santo Irineu de Lyon","bio":"Bispo e doutor da Igreja que defendeu a fé apostólica.","intention":"Pela unidade e pela fidelidade ao Evangelho.","verse":"2Ts 2,15"},{"name":"São Bento José Labre","bio":"Peregrino que viveu na pobreza e na confiança na providência divina.","intention":"Pelos moradores de rua e pelos marginalizados.","verse":"Mt 5,3"},{"name":"Santa Catarina Labouré","bio":"Religiosa que recebeu a missão de difundir a Medalha Milagrosa.","intention":"Pela confiança em Maria e pela caridade.","verse":"Lc 1,49"},{"name":"São André Bessette","bio":"Irmão religioso conhecido pela humildade e devoção a São José.","intention":"Pelos humildes e pelos que buscam consolo.","verse":"Mt 11,29"},{"name":"Santa Bernadette Soubirous","bio":"Jovem que testemunhou as aparições de Nossa Senhora em Lourdes.","intention":"Pela simplicidade, humildade e confiança em Deus.","verse":"Mt 5,8"},{"name":"São Charbel Makhlouf","bio":"Monge maronita que viveu em oração, silêncio e contemplação.","intention":"Pela paz interior e pela vida de oração.","verse":"Sl 46,11"},{"name":"Santa Teresa Benedita da Cruz (Edith Stein)","bio":"Filósofa e carmelita que testemunhou a fé até o martírio.","intention":"Pelos que buscam a verdade e pela paz entre os povos.","verse":"Jo 14,6"},{"name":"São Nuno de Santa Maria","bio":"Militar português que se tornou carmelita e viveu com humildade.","intention":"Pela conversão e pelo uso da vida a serviço do bem.","verse":"Mt 20,26"},{"name":"Santa Isabel de Portugal","bio":"Rainha que trabalhou pela paz e cuidou dos pobres.","intention":"Pela reconciliação e pela paz nas famílias.","verse":"Mt 5,9"},{"name":"São Geraldo Majella","bio":"Irmão redentorista conhecido pela simplicidade e serviço aos necessitados.","intention":"Pelas mães, gestantes e crianças.","verse":"Sl 127,3"},{"name":"Santa Maria Goretti","bio":"Jovem mártir que testemunhou o perdão e a dignidade humana.","intention":"Pelos jovens e por quem sofreu violência.","verse":"Mt 5,7"},{"name":"São Domingos Sávio","bio":"Adolescente aluno de Dom Bosco, exemplo de alegria e vida cristã.","intention":"Pelas crianças e adolescentes na caminhada da fé.","verse":"1Tm 4,12"},{"name":"Santa Rosa de Lima","bio":"Primeira santa canonizada das Américas, viveu em oração e caridade.","intention":"Pela América Latina e pelos que vivem com simplicidade.","verse":"Mt 6,6"},{"name":"São Cristóvão","bio":"Santo popularmente invocado como protetor dos viajantes.","intention":"Pelos motoristas, viajantes e por todos nas estradas.","verse":"Sl 121,8"},{"name":"São Floriano","bio":"Mártir venerado como protetor contra incêndios e padroeiro dos bombeiros.","intention":"Pelos bombeiros e por quem arrisca a vida para salvar.","verse":"Jo 15,13"},{"name":"Santa Bárbara","bio":"Virgem e mártir, testemunhou sua fé em Cristo diante da perseguição.","intention":"Pela coragem e proteção nas adversidades.","verse":"Sl 18,3"},{"name":"São Brás","bio":"Bispo e mártir venerado como intercessor nas enfermidades da garganta.","intention":"Pelos enfermos e por quem precisa de alívio.","verse":"Sl 103,3"},{"name":"São Nicolau","bio":"Bispo conhecido pela generosidade e cuidado com os necessitados.","intention":"Pela partilha, pelas crianças e pelas famílias.","verse":"At 20,35"},{"name":"São Patrício","bio":"Missionário que anunciou o Evangelho na Irlanda.","intention":"Pelos missionários e pela evangelização dos povos.","verse":"Mt 28,19"}];
+
+const slugify = str => str.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/(^-|-$)/g,"");
+
+const SAINTS = [...BASE_SAINTS, ...EXTRA_SAINTS].map(s => ({
+  ...s,
+  slug: slugify(s.name),
+  category: s.category || "Intercessor para 2027"
+}));
+
 const verseNotes = {
-"Mt 6,33":"Buscai primeiro o Reino de Deus e a sua justiça.",
-"Mt 5,9":"Bem-aventurados os que promovem a paz, porque serão chamados filhos de Deus.",
-"1Cor 13,13":"Agora, portanto, permanecem a fé, a esperança e a caridade. A maior delas, porém, é a caridade.",
-"Mt 1,24":"José fez conforme o anjo do Senhor lhe havia ordenado.",
-"Lc 1,38":"Eis aqui a serva do Senhor; faça-se em mim segundo a tua palavra.",
-"Lc 1,37":"Para Deus, com efeito, nada é impossível.",
-"Sl 34,18":"O Senhor está perto dos que têm o coração ferido.",
-"Mt 25,40":"Todas as vezes que fizestes isso a um destes meus irmãos mais pequeninos, foi a mim que o fizestes.",
-"Jo 14,27":"Deixo-vos a paz, a minha paz vos dou.",
-"Mt 25,35":"Eu estava com fome, e me destes de comer; estava com sede, e me destes de beber.",
-"Sl 91,2":"Tu és meu refúgio e minha fortaleza, meu Deus, em quem confio.",
-"Jo 8,12":"Eu sou a luz do mundo. Quem me segue não caminhará nas trevas.",
-"Mt 10,22":"Aquele que perseverar até o fim será salvo.",
-"Sl 150,6":"Todo ser que respira louve o Senhor!",
-"Jo 6,35":"Eu sou o pão da vida. Quem vem a mim nunca mais terá fome.",
-"Fl 4,13":"Tudo posso naquele que me fortalece.",
-"Jo 20,18":"Maria Madalena foi anunciar aos discípulos: Eu vi o Senhor!",
-"Sl 42,2":"Minha alma tem sede de Deus, do Deus vivo.",
-"Pr 22,6":"Ensina à criança o caminho que ela deve seguir.",
-"Jo 15,13":"Ninguém tem maior amor do que aquele que dá a vida por seus amigos.",
-"Gl 5,1":"Foi para a liberdade que Cristo nos libertou.",
-"Jo 6,51":"Eu sou o pão vivo que desceu do céu.",
-"1Tm 4,12":"Sê para os fiéis um modelo na palavra, na conduta, no amor, na fé e na pureza.",
-"Mt 5,16":"Brilhe a vossa luz diante dos homens.",
-"Mt 11,28":"Vinde a mim, todos vós que estais cansados e carregados de fardos, e eu vos darei descanso.",
-"At 20,35":"Há mais felicidade em dar do que em receber.",
-"Is 1,17":"Aprendei a fazer o bem, procurai o direito.",
-"Jo 10,10":"Eu vim para que tenham vida e a tenham em abundância.",
-"Mt 10,8":"De graça recebestes, de graça dai.",
-"Sl 103,3":"É ele quem perdoa todas as tuas culpas e cura todas as tuas enfermidades.",
-"At 7,60":"Senhor, não lhes leves em conta este pecado.",
-"At 11,23":"Exortava todos a permanecerem fiéis ao Senhor, com firmeza de coração.",
-"Ap 2,10":"Sê fiel até a morte, e eu te darei a coroa da vida.",
-"1Pd 3,15":"Estai sempre prontos a dar razão da vossa esperança.",
-"2Ts 2,15":"Permanecei firmes e guardai os ensinamentos que vos transmitimos.",
-"Sl 27,4":"Uma só coisa peço ao Senhor: habitar na casa do Senhor todos os dias.",
-"Cl 3,16":"A palavra de Cristo habite em vós com toda a sua riqueza.",
-"Sl 46,10":"Parai e sabei que eu sou Deus.",
-"Jo 14,6":"Eu sou o caminho, a verdade e a vida.",
-"Jo 1,14":"E a Palavra se fez carne e veio morar entre nós.",
-"Rm 12,12":"Alegrai-vos na esperança, sede pacientes na tribulação e perseverai na oração.",
-"Mt 5,7":"Bem-aventurados os misericordiosos, porque alcançarão misericórdia.",
-"Jo 13,34":"Amai-vos uns aos outros. Como eu vos amei, assim também vós deveis amar-vos.",
-"Jo 17,21":"Que todos sejam um, para que o mundo creia.",
-"Rm 10,15":"Como são belos os pés dos que anunciam boas-novas!",
-"Mt 28,19":"Ide, pois, e fazei discípulos todos os povos.",
-"Js 1,9":"Sê forte e corajoso. O Senhor teu Deus estará contigo por onde quer que andes.",
-"Sl 121,8":"O Senhor guardará tua saída e tua chegada, desde agora e para sempre.",
-"Mt 6,25":"Não vos preocupeis com a vossa vida; vosso Pai celeste sabe do que precisais.",
-"Ez 36,26":"Eu vos darei um coração novo e porei em vós um espírito novo.",
-"Jo 15,9":"Permanecei no meu amor.",
-"Pr 31,20":"Abre a mão ao necessitado e estende os braços ao pobre.",
-"Lv 19,32":"Levanta-te diante dos cabelos brancos e honra a pessoa idosa.",
-"Mc 1,15":"O tempo já se completou e o Reino de Deus está próximo. Convertei-vos e crede no Evangelho.",
-"Sl 96,1":"Cantai ao Senhor um cântico novo; cantai ao Senhor, terra inteira.",
-"Jo 6,56":"Quem come a minha carne e bebe o meu sangue permanece em mim, e eu nele.",
-"1Ts 5,17":"Orai sem cessar.",
-"Pr 4,13":"Apega-te à instrução e não a soltes.",
-"Mt 5,10":"Bem-aventurados os perseguidos por causa da justiça, porque deles é o Reino dos Céus.",
-"1Cor 10,17":"Há um só pão, e nós, embora muitos, somos um só corpo.",
-"Rm 12,18":"Se possível, no que depender de vós, vivei em paz com todos.",
-"Cl 3,23":"Tudo o que fizerdes, fazei-o de coração, como para o Senhor.",
-"2Cor 1,4":"Ele nos consola em todas as nossas tribulações.",
-"1Tm 4,16":"Cuida de ti mesmo e do teu ensinamento.",
-"Mt 8,3":"Jesus estendeu a mão, tocou nele e disse: Eu quero, fica purificado!",
-"Mt 20,26":"Quem quiser tornar-se grande entre vós, seja aquele que vos serve.",
-"Sl 18,3":"O Senhor é minha rocha, minha fortaleza e meu libertador.",
-"Mt 3,11":"Ele vos batizará com o Espírito Santo e com fogo.",
-"Mt 9,9":"Segue-me. Ele se levantou e o seguiu.",
-"Jo 1,41":"Encontramos o Messias.",
-"Jo 1,46":"Vem e vê.",
-"Jo 1,47":"Aí vem um verdadeiro israelita, em quem não há falsidade.",
-"Jo 20,28":"Meu Senhor e meu Deus!",
-"At 1,26":"A sorte caiu sobre Matias, que foi juntado aos onze apóstolos.",
-"Jo 15,4":"Permanecei em mim, e eu permanecerei em vós.",
-"Mt 6,6":"Quando orares, entra no teu quarto, fecha a porta e ora ao teu Pai em segredo.",
-"Mt 25,36":"Estive doente, e cuidastes de mim.",
-"Mt 5,3":"Bem-aventurados os pobres em espírito, porque deles é o Reino dos Céus."
+  "Mt 6,33":"Buscai primeiro o Reino de Deus e a sua justiça.",
+  "Mt 5,9":"Bem-aventurados os que promovem a paz, porque serão chamados filhos de Deus.",
+  "1Cor 13,13":"Agora, portanto, permanecem a fé, a esperança e a caridade. A maior delas, porém, é a caridade.",
+  "Mt 1,24":"José fez conforme o anjo do Senhor lhe havia ordenado.",
+  "Lc 1,38":"Eis aqui a serva do Senhor; faça-se em mim segundo a tua palavra.",
+  "Lc 1,37":"Para Deus, com efeito, nada é impossível.",
+  "Sl 34,18":"O Senhor está perto dos que têm o coração ferido.",
+  "Mt 25,40":"Todas as vezes que fizestes isso a um destes meus irmãos mais pequeninos, foi a mim que o fizestes.",
+  "Jo 14,27":"Deixo-vos a paz, a minha paz vos dou.",
+  "Mt 25,35":"Eu estava com fome, e me destes de comer; estava com sede, e me destes de beber.",
+  "Sl 91,2":"Tu és meu refúgio e minha fortaleza, meu Deus, em quem confio.",
+  "Jo 8,12":"Eu sou a luz do mundo. Quem me segue não caminhará nas trevas.",
+  "Mt 10,22":"Aquele que perseverar até o fim será salvo.",
+  "Sl 150,6":"Todo ser que respira louve o Senhor!",
+  "Jo 6,35":"Eu sou o pão da vida. Quem vem a mim nunca mais terá fome.",
+  "Fl 4,13":"Tudo posso naquele que me fortalece.",
+  "Jo 20,18":"Maria Madalena foi anunciar aos discípulos: Eu vi o Senhor!",
+  "Sl 42,2":"Minha alma tem sede de Deus, do Deus vivo.",
+  "Pr 22,6":"Ensina à criança o caminho que ela deve seguir.",
+  "Jo 15,13":"Ninguém tem maior amor do que aquele que dá a vida por seus amigos.",
+  "Gl 5,1":"Foi para a liberdade que Cristo nos libertou.",
+  "Jo 6,51":"Eu sou o pão vivo que desceu do céu.",
+  "1Tm 4,12":"Sê para os fiéis um modelo na palavra, na conduta, no amor, na fé e na pureza.",
+  "Mt 5,16":"Brilhe a vossa luz diante dos homens.",
+  "Mt 11,28":"Vinde a mim, todos vós que estais cansados e carregados de fardos, e eu vos darei descanso.",
+  "At 20,35":"Há mais felicidade em dar do que em receber.",
+  "Is 1,17":"Aprendei a fazer o bem, procurai o direito.",
+  "Jo 10,10":"Eu vim para que tenham vida e a tenham em abundância.",
+  "Mt 10,8":"De graça recebestes, de graça dai.",
+  "Sl 103,3":"É ele quem perdoa todas as tuas culpas e cura todas as tuas enfermidades.",
+  "At 7,60":"Senhor, não lhes leves em conta este pecado.",
+  "At 11,23":"Exortava todos a permanecerem fiéis ao Senhor, com firmeza de coração.",
+  "Ap 2,10":"Sê fiel até a morte, e eu te darei a coroa da vida.",
+  "1Pd 3,15":"Estai sempre prontos a dar razão da vossa esperança.",
+  "2Ts 2,15":"Permanecei firmes e guardai os ensinamentos que vos transmitimos.",
+  "Sl 46,10":"Parai e sabei que eu sou Deus.",
+  "Jo 14,6":"Eu sou o caminho, a verdade e a vida.",
+  "Rm 12,12":"Alegrai-vos na esperança, sede pacientes na tribulação e perseverai na oração.",
+  "Mt 5,7":"Bem-aventurados os misericordiosos, porque alcançarão misericórdia.",
+  "Jo 13,34":"Amai-vos uns aos outros. Como eu vos amei, assim também vós deveis amar-vos.",
+  "Jo 17,21":"Que todos sejam um, para que o mundo creia.",
+  "Rm 10,15":"Como são belos os pés dos que anunciam boas-novas!",
+  "Mt 28,19":"Ide, pois, e fazei discípulos todos os povos.",
+  "Js 1,9":"Sê forte e corajoso. O Senhor teu Deus estará contigo por onde quer que andes.",
+  "Sl 121,8":"O Senhor guardará tua saída e tua chegada, desde agora e para sempre.",
+  "Mt 6,25":"Não vos preocupeis com a vossa vida; vosso Pai celeste sabe do que precisais.",
+  "Jo 6,56":"Quem come a minha carne e bebe o meu sangue permanece em mim, e eu nele.",
+  "Mt 20,26":"Quem quiser tornar-se grande entre vós, seja aquele que vos serve.",
+  "Sl 18,3":"O Senhor é minha rocha, minha fortaleza e meu libertador.",
+  "Mt 9,9":"Segue-me. Ele se levantou e o seguiu.",
+  "Jo 1,41":"Encontramos o Messias.",
+  "Jo 1,46":"Vem e vê.",
+  "Jo 1,47":"Aí vem um verdadeiro israelita, em quem não há falsidade.",
+  "Jo 20,28":"Meu Senhor e meu Deus!",
+  "At 1,26":"A sorte caiu sobre Matias, que foi juntado aos onze apóstolos.",
+  "Jo 15,4":"Permanecei em mim, e eu permanecerei em vós.",
+  "Mt 6,6":"Quando orares, entra no teu quarto, fecha a porta e ora ao teu Pai em segredo.",
+  "Mt 25,36":"Estive doente, e cuidastes de mim.",
+  "Mt 5,3":"Bem-aventurados os pobres em espírito, porque deles é o Reino dos Céus.",
+  "Lc 1,28":"Ave, cheia de graça, o Senhor está contigo.",
+  "Lc 10,38":"Marta acolheu-o em sua casa.",
+  "Mt 11,29":"Aprendei de mim, que sou manso e humilde de coração."
 };
-const palettes=[["#d9b878","#243650","#f4e7cc"],["#c79b68","#6d3840","#f2e5d2"],["#c9b77b","#31534c","#f7edd9"],["#d7a28d","#493b5c","#f4e4d8"],["#c7a76b","#59422e","#f4e8ce"],["#b7a5c9","#34475f","#f2e8df"]];
-let current=null;
-const $=id=>document.getElementById(id);
-function artFor(s,index){
- const p=palettes[index%palettes.length], sym=["✝","✧","❀","◈","✦","☼"][index%6];
- return `<svg viewBox="0 0 220 250" role="img" aria-label="Ilustração simbólica de um santo" xmlns="http://www.w3.org/2000/svg">
- <defs><linearGradient id="robe${index}" x1="0" y1="0" x2="1" y2="1"><stop stop-color="${p[0]}"/><stop offset="1" stop-color="${p[1]}"/></linearGradient></defs>
- <circle cx="110" cy="111" r="91" fill="${p[2]}" opacity=".65"/><circle cx="110" cy="78" r="39" fill="none" stroke="#b28a45" stroke-width="3"/><circle cx="110" cy="78" r="32" fill="${p[0]}" opacity=".25"/>
- <path d="M53 231 Q59 160 88 143 L110 153 L132 143 Q161 160 167 231Z" fill="url(#robe${index})" stroke="#8d7047" stroke-width="2"/>
- <path d="M93 144 Q110 156 127 144 L138 231 L82 231Z" fill="${p[2]}" opacity=".9"/>
- <path d="M110 33 L110 55 M100 44 L120 44" stroke="#b28a45" stroke-width="3" stroke-linecap="round"/>
- <ellipse cx="110" cy="82" rx="23" ry="28" fill="#d7ad85"/><path d="M88 78 Q89 48 111 49 Q135 51 133 81 Q124 68 110 68 Q98 68 88 78" fill="#493b32"/>
- <circle cx="102" cy="83" r="2" fill="#43362d"/><circle cx="118" cy="83" r="2" fill="#43362d"/><path d="M105 96 Q110 100 115 96" fill="none" stroke="#8e5e4b" stroke-width="1.5" stroke-linecap="round"/>
- <path d="M87 151 Q110 169 133 151" fill="none" stroke="${p[2]}" stroke-width="3"/><path d="M110 160 L110 212" stroke="#b28a45" stroke-width="2"/>
- <circle cx="153" cy="169" r="17" fill="#fff9e9" stroke="#b28a45" stroke-width="1.5"/><text x="153" y="175" text-anchor="middle" font-size="17" fill="#9b763f">${sym}</text>
- <text x="110" y="245" text-anchor="middle" font-size="8" letter-spacing="2" fill="#8c7047">✦ FÉ · ESPERANÇA · AMOR ✦</text></svg>`;
+
+const $ = id => document.getElementById(id);
+let current = null;
+$("catalogHint").textContent = `São ${SAINTS.length} santos e santas para conhecer e ter como inspiração · Sem cadastro.`;
+
+function basePageUrl(){
+  return location.origin + location.pathname;
 }
+
+function shareUrlFor(saint){
+  return `${basePageUrl()}?santo=${encodeURIComponent(saint.slug)}`;
+}
+
+function showSaint(saint, updateUrl = true){
+  current = saint;
+  $("saintCategory").textContent = saint.category;
+  $("saintName").textContent = saint.name;
+  $("saintBio").textContent = saint.bio;
+  $("saintIntention").textContent = saint.intention;
+  $("saintVerse").textContent = saint.verse;
+  $("verseText").textContent = verseNotes[saint.verse] || "Leia esta passagem na Bíblia e guarde sua mensagem no coração.";
+  $("result").classList.add("show");
+  if(updateUrl && history.replaceState){
+    history.replaceState(null, "", `?santo=${encodeURIComponent(saint.slug)}`);
+  }
+  setTimeout(() => $("result").scrollIntoView({behavior:"smooth",block:"start"}), 120);
+}
+
 function draw(){
- let idx=Math.floor(Math.random()*SAINTS.length);
- if(current && SAINTS.length>1){while(SAINTS[idx].name===current.name)idx=Math.floor(Math.random()*SAINTS.length);}
- current=SAINTS[idx];
- $("saintName").textContent=current.name;
- $("saintBio").textContent=current.bio;
- $("saintIntention").textContent=current.intention;
- $("saintVerse").textContent=current.verse;
- $("verseText").textContent=verseNotes[current.verse] || "Leia esta passagem na Bíblia e guarde sua mensagem no coração.";
- $("saintArt").innerHTML=artFor(current,idx);
- $("result").classList.add("show");
- $("intro").scrollIntoView({behavior:"smooth",block:"start"});
- setTimeout(()=>$("result").scrollIntoView({behavior:"smooth",block:"start"}),180);
+  let idx = Math.floor(Math.random() * SAINTS.length);
+  if(current && SAINTS.length > 1){
+    while(SAINTS[idx].slug === current.slug) idx = Math.floor(Math.random() * SAINTS.length);
+  }
+  showSaint(SAINTS[idx]);
 }
-function message(){
- return `✦ SEU SANTO PARA 2027 ✦\n${current.name}\n\nBREVE HISTÓRIA\n${current.bio}\n\nINTENÇÃO ESPIRITUAL PARA 2027\n${current.intention}\n\nPALAVRA PARA MEDITAR: ${current.verse}\n${verseNotes[current.verse]||""}\n\nQue este santo seja uma inspiração em seu lar durante todo o ano. Reúna sua família, reserve um momento de oração e caminhem juntos na fé!\n\nParóquia São Sebastião – Diocese de Petrópolis`;
+
+function prayerMessage(){
+  return `✦ SEU SANTO PARA 2027 ✦\n${current.name}\n\nHISTÓRIA\n${current.bio}\n\nINTENÇÃO PARA 2027\n${current.intention}\n\nPALAVRA: ${current.verse}\n${verseNotes[current.verse] || ""}\n\nParóquia São Sebastião – Diocese de Petrópolis`;
 }
-$("drawBtn").addEventListener("click",draw);
-$("againBtn").addEventListener("click",draw);
-$("copyBtn").addEventListener("click",async()=>{
- if(!current)return;
- try{await navigator.clipboard.writeText(message());$("copyBtn").textContent="✓ Mensagem copiada";setTimeout(()=>$("copyBtn").textContent="Copiar mensagem",1800);}
- catch(e){alert(message());}
+
+$("drawBtn").addEventListener("click", draw);
+$("againBtn").addEventListener("click", draw);
+$("printBtn").addEventListener("click", () => window.print());
+
+$("copyBtn").addEventListener("click", async () => {
+  if(!current) return;
+  try{
+    await navigator.clipboard.writeText(prayerMessage());
+    $("copyBtn").textContent = "✓ Oração copiada";
+    setTimeout(() => $("copyBtn").textContent = "Copiar oração", 1800);
+  }catch{ alert(prayerMessage()); }
 });
-$("shareBtn").addEventListener("click",async()=>{
- if(!current)return;
- if(navigator.share){try{await navigator.share({title:`Meu santo para 2027: ${current.name}`,text:message(),url:location.href});}catch(e){}}
- else{try{await navigator.clipboard.writeText(message()+"\n"+location.href);$("shareBtn").textContent="✓ Texto copiado";setTimeout(()=>$("shareBtn").textContent="↗ Compartilhar",1800);}catch(e){alert(message());}}
+
+$("shareBtn").addEventListener("click", async () => {
+  if(!current) return;
+  const url = shareUrlFor(current);
+  if(navigator.share){
+    try{ await navigator.share({title:`Meu santo para 2027: ${current.name}`,text:prayerMessage(),url}); return; }
+    catch{}
+  }
+  try{
+    await navigator.clipboard.writeText(url);
+    $("shareBtn").textContent = "✓ Link copiado";
+    setTimeout(() => $("shareBtn").textContent = "↗ Compartilhar link", 1800);
+  }catch{ alert(url); }
 });
+
+const qrDialog = $("qrDialog");
+$("qrBtn").addEventListener("click", () => {
+  $("qrImg").src = `https://api.qrserver.com/v1/create-qr-code/?size=240x240&data=${encodeURIComponent(basePageUrl())}`;
+  qrDialog.showModal();
+});
+$("closeQrBtn").addEventListener("click", () => qrDialog.close());
+
+const paramSlug = new URLSearchParams(location.search).get("santo");
+if(paramSlug){
+  const found = SAINTS.find(s => s.slug === paramSlug);
+  if(found) showSaint(found, false);
+}
 </script>
 </body>
 </html>
